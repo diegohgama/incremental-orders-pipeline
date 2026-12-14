@@ -1,0 +1,5 @@
+id,revision,day,cents,status
+A,2,2026-11-27,12000,cancelled
+B,2,2026-11-28,9000,paid
+C,1,2026-11-28,4500,paid
+C,2,2026-11-28,5500,paid
